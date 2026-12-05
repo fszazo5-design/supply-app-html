@@ -17,3 +17,9 @@
 ## الموقع
 
 https://supply-app-html.pages.dev
+
+## تحديث الموقع
+
+```
+npx wrangler pages deploy . --project-name supply-app-html
+```
